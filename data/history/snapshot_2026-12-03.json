@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-03",
-  "updated_at": "2026-12-03 21:41:42",
+  "updated_at": "2026-12-04 16:41:06",
   "status": "ready",
   "market_breadth": 58.06451612903226,
   "coverage_mean": 168.48387096774192,
@@ -1223,24 +1223,24 @@
   },
   "avix": {
     "latest": {
-      "valuation_time": "2026-12-03 16:56:47",
-      "trade_date": "2026-12-03 00:00:00",
-      "avix": 19.2645,
-      "var30": 0.03711196181953855,
+      "valuation_time": "2026-12-04 10:30:04",
+      "trade_date": "2026-12-04 00:00:00",
+      "avix": 19.3983,
+      "var30": 0.03762952881645134,
       "near_expiry": "2026-12-18",
       "next_expiry": "2027-01-15",
-      "near_dte": 15,
-      "next_dte": 43,
-      "near_var": 0.0401080024416192,
-      "next_var": 0.03620618209658393,
-      "near_forward": 4034.9915406977616,
-      "next_forward": 4009.4152553752156,
+      "near_dte": 14,
+      "next_dte": 42,
+      "near_var": 0.04091857334876291,
+      "next_var": 0.036807267683373446,
+      "near_forward": 4040.5950523411043,
+      "next_forward": 4016.926782020068,
       "near_k0": 4000.0,
       "next_k0": 4000.0,
       "near_n_options": 34,
       "next_n_options": 23,
       "near_rate": 0.013718999999999999,
-      "next_rate": 0.013764716666666666,
+      "next_rate": 0.0137612,
       "quality": "OK",
       "note": "正常双期限插值",
       "source": "CLOSE_MID"
@@ -39859,6 +39859,29 @@
         "next_n_options": 23,
         "near_rate": 0.013718999999999999,
         "next_rate": 0.013764716666666666,
+        "quality": "OK",
+        "note": "正常双期限插值",
+        "source": "CLOSE_MID"
+      },
+      {
+        "valuation_time": "2026-12-04 10:30:04",
+        "trade_date": "2026-12-04 00:00:00",
+        "avix": 19.3983,
+        "var30": 0.03762952881645134,
+        "near_expiry": "2026-12-18",
+        "next_expiry": "2027-01-15",
+        "near_dte": 14,
+        "next_dte": 42,
+        "near_var": 0.04091857334876291,
+        "next_var": 0.036807267683373446,
+        "near_forward": 4040.5950523411043,
+        "next_forward": 4016.926782020068,
+        "near_k0": 4000.0,
+        "next_k0": 4000.0,
+        "near_n_options": 34,
+        "next_n_options": 23,
+        "near_rate": 0.013718999999999999,
+        "next_rate": 0.0137612,
         "quality": "OK",
         "note": "正常双期限插值",
         "source": "CLOSE_MID"
@@ -115421,7 +115444,8 @@
         "execution_sse_open": NaN
       }
     ],
-    "note": "本次跳过 AVIX 实时刷新，使用历史缓存"
+    "note": "本次跳过 AVIX 实时刷新，使用历史缓存",
+    "signal_note": "AVIX 指数已到 2026-12-04；S3/S4 信号因上证指数源滞后暂到 2026-12-03。"
   },
   "sectors": [
     {
