@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12 12:32:25",
+  "updated_at": "2026-12-15 16:53:18",
   "status": "ready",
   "mode": "regenerated",
   "reason": "300-day full-risk grid regenerated successfully",
   "official_metadata": {
-    "generated_at": "2026-12-12 12:32:25",
+    "generated_at": "2026-12-15 16:53:18",
     "status": "ready",
     "update_mode": "promote",
     "promoted": true,
@@ -14,7 +14,7 @@
     "lookback_days": 300,
     "warmup_days": 90,
     "min_sectors_per_day": 20,
-    "first_trade_date": "2025-09-04",
+    "first_trade_date": "2025-09-03",
     "last_trade_date": "2026-12-10",
     "observed_trade_days": 300,
     "observed_sectors": 31,
