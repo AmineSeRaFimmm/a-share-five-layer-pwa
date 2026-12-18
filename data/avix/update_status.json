@@ -1,9 +1,9 @@
 {
   "status": "ready",
   "reason": "AVIX 缓存更新成功",
-  "updated_at": "2026-12-18 17:59:45",
+  "updated_at": "2026-12-18 21:48:04",
   "latest": {
-    "valuation_time": "2026-12-18 17:59:05",
+    "valuation_time": "2026-12-18 21:47:10",
     "trade_date": "2026-12-18",
     "avix": 17.4275,
     "var30": 0.030371732106071518,
