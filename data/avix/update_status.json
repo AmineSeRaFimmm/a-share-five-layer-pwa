@@ -1,9 +1,9 @@
 {
   "status": "ready",
   "reason": "AVIX 缓存更新成功",
-  "updated_at": "2026-12-23 15:46:50",
+  "updated_at": "2026-12-23 18:45:56",
   "latest": {
-    "valuation_time": "2026-12-23 15:45:56",
+    "valuation_time": "2026-12-23 18:45:12",
     "trade_date": "2026-12-23",
     "avix": 16.8917,
     "var30": 0.02853306116247108,
@@ -25,5 +25,5 @@
     "note": "正常双期限插值",
     "source": "CLOSE_MID"
   },
-  "signal_latest_trade_date": "2026-12-22"
+  "signal_latest_trade_date": "2026-12-23"
 }
