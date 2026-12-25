@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 02:00:20",
+  "generated_at": "2026-12-26 02:02:07",
   "status": "ready",
   "update_mode": "promote",
   "promoted": true,
@@ -9,8 +9,8 @@
   "lookback_days": 300,
   "warmup_days": 90,
   "min_sectors_per_day": 20,
-  "first_trade_date": "2025-09-15",
-  "last_trade_date": "2026-12-23",
+  "first_trade_date": "2025-09-16",
+  "last_trade_date": "2026-12-24",
   "observed_trade_days": 300,
   "observed_sectors": 31,
   "grid_size": 384,
@@ -31,12 +31,12 @@
     "交易次数": 84.0,
     "交易胜率": 0.5,
     "日胜率": 0.5082872928176796,
-    "相对胜率": 0.5133333333333333,
+    "相对胜率": 0.5166666666666667,
     "profit_factor": 1.4656988596782499,
     "最长连续亏损": 8.0,
     "持仓占比": 0.6033333333333334
   },
-  "compare_status": "mismatch_requires_review",
+  "compare_status": "match_within_tolerance",
   "outputs": {
     "candidate_results": "data/backtest/top1_fullrisk_grid_300_results_candidate.csv",
     "candidate_top20": "data/backtest/top1_fullrisk_grid_300_top20_candidate.csv",
@@ -58,25 +58,9 @@
     "ETF transaction cost is still intentionally excluded"
   ],
   "comparison": {
-    "status": "mismatch_requires_review",
-    "message": "candidate 与正式基准表差异较大，需人工复核后再 promote。",
+    "status": "match_within_tolerance",
+    "message": "candidate 与正式基准表差异在容忍范围内。",
     "official_primary": {
-      "买入广度": 0.7,
-      "卖出广度": 0.35,
-      "综合分阈值": 54.0,
-      "风险分阈值": 45.0,
-      "累计收益": 0.253012464202484,
-      "年化收益": 0.20859982918948639,
-      "最大回撤": -0.1568164937820955,
-      "交易次数": 84.0,
-      "交易胜率": 0.5119047619047619,
-      "日胜率": 0.5193370165745856,
-      "相对胜率": 0.5133333333333333,
-      "profit_factor": 1.5719884157870365,
-      "最长连续亏损": 8.0,
-      "持仓占比": 0.6033333333333334
-    },
-    "candidate_primary": {
       "买入广度": 0.7,
       "卖出广度": 0.35,
       "综合分阈值": 54.0,
@@ -92,21 +76,37 @@
       "最长连续亏损": 8.0,
       "持仓占比": 0.6033333333333334
     },
+    "candidate_primary": {
+      "买入广度": 0.7,
+      "卖出广度": 0.35,
+      "综合分阈值": 54.0,
+      "风险分阈值": 45.0,
+      "累计收益": 0.2054322779272688,
+      "年化收益": 0.16993023773455418,
+      "最大回撤": -0.1568164937820946,
+      "交易次数": 84.0,
+      "交易胜率": 0.5,
+      "日胜率": 0.5082872928176796,
+      "相对胜率": 0.5166666666666667,
+      "profit_factor": 1.4656988596782499,
+      "最长连续亏损": 8.0,
+      "持仓占比": 0.6033333333333334
+    },
     "metric_diffs": {
       "累计收益": {
-        "official": 0.253012464202484,
+        "official": 0.2054322779272688,
         "candidate": 0.2054322779272688,
-        "diff": -0.04758018627521521
+        "diff": 0.0
       },
       "年化收益": {
-        "official": 0.20859982918948639,
+        "official": 0.16993023773455418,
         "candidate": 0.16993023773455418,
-        "diff": -0.038669591454932206
+        "diff": 0.0
       },
       "最大回撤": {
-        "official": -0.1568164937820955,
+        "official": -0.1568164937820946,
         "candidate": -0.1568164937820946,
-        "diff": 8.881784197001252e-16
+        "diff": 0.0
       },
       "交易次数": {
         "official": 84.0,
@@ -114,24 +114,24 @@
         "diff": 0.0
       },
       "交易胜率": {
-        "official": 0.5119047619047619,
+        "official": 0.5,
         "candidate": 0.5,
-        "diff": -0.011904761904761862
+        "diff": 0.0
       },
       "日胜率": {
-        "official": 0.5193370165745856,
+        "official": 0.5082872928176796,
         "candidate": 0.5082872928176796,
-        "diff": -0.011049723756906049
+        "diff": 0.0
       },
       "相对胜率": {
         "official": 0.5133333333333333,
-        "candidate": 0.5133333333333333,
-        "diff": 0.0
+        "candidate": 0.5166666666666667,
+        "diff": 0.0033333333333334103
       },
       "profit_factor": {
-        "official": 1.5719884157870365,
+        "official": 1.4656988596782499,
         "candidate": 1.4656988596782499,
-        "diff": -0.10628955610878665
+        "diff": 0.0
       },
       "最长连续亏损": {
         "official": 8.0,

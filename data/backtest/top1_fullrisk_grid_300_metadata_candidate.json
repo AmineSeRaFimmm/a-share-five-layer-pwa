@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 02:00:20",
+  "generated_at": "2026-12-26 02:02:07",
   "status": "ready",
   "update_mode": "promote",
   "promoted": true,
@@ -9,8 +9,8 @@
   "lookback_days": 300,
   "warmup_days": 90,
   "min_sectors_per_day": 20,
-  "first_trade_date": "2025-09-15",
-  "last_trade_date": "2026-12-23",
+  "first_trade_date": "2025-09-16",
+  "last_trade_date": "2026-12-24",
   "observed_trade_days": 300,
   "observed_sectors": 31,
   "grid_size": 384,
@@ -31,12 +31,12 @@
     "交易次数": 84.0,
     "交易胜率": 0.5,
     "日胜率": 0.5082872928176796,
-    "相对胜率": 0.5133333333333333,
+    "相对胜率": 0.5166666666666667,
     "profit_factor": 1.4656988596782499,
     "最长连续亏损": 8.0,
     "持仓占比": 0.6033333333333334
   },
-  "compare_status": "mismatch_requires_review",
+  "compare_status": "match_within_tolerance",
   "outputs": {
     "candidate_results": "data/backtest/top1_fullrisk_grid_300_results_candidate.csv",
     "candidate_top20": "data/backtest/top1_fullrisk_grid_300_top20_candidate.csv",
